@@ -1,0 +1,56 @@
+body {
+    background-image: url(../assets/img/istockphoto-923519778-612x612.jpg);
+    background-size: cover;
+    background-color: lightblue;
+    background-attachment: fixed;
+}
+.header{
+    font-size: 25px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 5px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    border-radius: 10px;
+    margin: 150px auto 30px;
+    max-width: 600px;
+}
+.subhead{
+    font-size: 25px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 5px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 10px;
+    margin: 30px auto;
+    max-width: 600px;
+}
+.gallery{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+.gallery img{
+    width: 200px;
+    border-radius: 10px;
+}
+.nav{
+    text-align: right;
+}
+.nav a{
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    
+}
+.media{
+    text-align: center;
+    margin: 40px;
+}
+.tableauPlaceholder{
+    max-width: 900px;
+    margin:30px auto;
+}
